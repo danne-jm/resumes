@@ -1,0 +1,174 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Formatting hyperrefs
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=blue,
+}
+
+% Formatting sections
+\titleformat{\section}{\large\bfseries\uppercase}{}{0pt}{}[\vspace{2pt}\titlerule\vspace{0.5em}]
+\titlespacing{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1ex plus .2ex}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{#1} & \textbf{#2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+    
+\begin{document}
+\pagestyle{empty}
+
+% Header
+\begin{center}
+    {\Huge \textbf{DANIEL JAURELL MEVORACH}} \\ \vspace{0.5em}
+    \href{mailto:danieljaurell@gmail.com}{danieljaurell@gmail.com} $|$ +32 478 07 82 01 $|$ Swedish, English, French \\
+    \href{https://linkedin.com/in/daniel-jaurell-mevorach}{\ linkedin.com/in/daniel-jaurell-mevorach} $|$ \href{https://github.com/danne-jm}{github.com/danne-jm}
+\end{center}
+
+% Summary (Fixed indentation to align with rest of document)
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    Belgian / Swedish Applied Computer Science graduate with hands-on experience in software engineering, cloud infrastructure and DevOps automation, from full-stack applications to enterprise tooling. Comfortable taking charge in multicultural teams: structuring requirements, troubleshooting, collaborating and presenting. Interested in bridging business needs and technology through structured IT solution delivery and continuous improvement. 
+    }}
+\end{itemize}
+
+% Technical Skills
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, TypeScript, Python, SQL} \\
+     \textbf{Storage}{: PostgreSQL, MySQL, MongoDB, Redis, Object Storage (R2, Blob)} \\
+     \textbf{Backend dev}{: Spring Boot, Express, REST APIs, WebSockets} \\
+     \textbf{Frontend dev}{: React, Next.js, TailwindCSS} \\
+     \textbf{Cloud}{: Azure, Azure DevOps, CI/CD, Cloudflare (Serverless services / DNS), Docker, Kubernetes} \\ % Ansible, Terraform
+     \textbf{Dev tools}{: Git, GitHub Actions, Git Hooks, Semantic Versioning, SonarQube, Checkmarx} \\
+     \textbf{Practices}{: Agile, Scrum, Kanban, SDLC, Requirements management, Jira, Confluence}
+    }}
+\end{itemize}
+
+% Education
+\section{Education}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeSubheading
+        {Professional Bachelor of Applied Computer Science (Bac+3 / Licence Pro.)}{2023 -- 2026}
+        {University-College Leuven-Limburg --- \textbf{Cum Laude}}{Leuven}
+    \resumeSubheading
+        {European Baccalaureate}{2011 -- 2023}
+        {\'Ecole europ\'eenne de Bruxelles II}{Brussels}
+\end{itemize}
+
+% Experience
+\section{Work Experience}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeSubheading
+        {Belfius}{Feb 2026 -- Jun 2026}
+        {Software Engineer Intern}{Brussels}
+        \begin{itemize}
+            \item[] \textbf{Automated Upgrade Pipeline}
+            \resumeItem{Built an Azure DevOps pipeline for application lifecycle management, automating dependency upgrades and Abstract Syntax Tree-based source-code migrations; saved ~30--120 minutes per package with consistent upgrades across codebases.}
+
+            \vspace{2pt}
+            \item[] \textbf{Backend Modernisation}
+            \resumeItem{Co-led a 4-person team modernising a client-facing backend and deploying it to Kubernetes; managed functional and non-functional requirements via MoSCoW, process flowcharts and Jira Kanban.}
+            \resumeItem{Analysed legacy authentication and user identities to preserve data integrity across incompatible frameworks; presented trade-offs to stakeholders and documented decisions and handover recommendations in Confluence.}
+            \resumeItem{Used SonarQube and Checkmarx to drive a 5x reduction in vulnerabilities and 12x in vulnerable packages.}
+        \end{itemize}
+
+    \resumeSubheading
+        {Erasmus Student Network Leuven}{Sep 2024 -- Jul 2025}
+        {IT Manager}{Leuven}
+        \begin{itemize}
+            \item[] \textbf{Web Development}
+            \resumeItem{Architected and deployed the organization's public website in Drupal (CMS).}
+            \resumeItem{Developed custom PHP web utilities, including an inventory manager and a QR-code ticketing tool with Google OAuth integration, streamlining board workflows and simplifying 80+ weekly event invitations.}
+            
+            \vspace{2pt}
+            \item[] \textbf{Cloud Infrastructure}
+            \resumeItem{Managed domains and web hosting via Hostinger.}
+        \end{itemize}
+        \vspace{-5pt}
+        \resumeSubSubheading{Regular Volunteer}{Sep 2023 -- Jul 2024}
+        \begin{itemize}
+            \item[] \textbf{Events}
+            \resumeItem{Set up events and staffed shifts for international student activities.}
+        \end{itemize}
+\end{itemize}
+
+% Projects
+\section{Projects}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeProjectHeading
+        {Dynamic Flow Engine $|$ \emph{Spring Boot, Vue.js, CI/CD, Sigrid}}{Sep 2025 -- Jan 2026}
+        \begin{itemize}
+            \resumeItem{One of three senior students guiding four juniors through a semester-long agile project building a configurable workflow engine for an external client.}
+            \resumeItem{Produced ERDs and flowcharts to break the proposed solution into tasks for the team; produced user stories with story points on a Kanban board.}
+            \resumeItem{Set up CI/CD and used Sigrid to continuously monitor code quality and prioritise improvements; wrote weekly team and code-quality reports for the coach.}
+            \resumeItem{Presented at client meetings, demonstrating progress and gathering feedback; mentored juniors throughout.}
+        \end{itemize}
+    %\resumeProjectHeading
+    %    {Safarban - Mobile App $|$ \emph{Spring Boot, React Native} $|$ \href{https://github.com/danne-jm/mobile-apps-team-07}{GitHub}}{Sep 2025 -- Jan 2026}
+    %    \begin{itemize}
+    %        \resumeItem{Developed a React Native application for vessel tracking and voyage monitoring. Implemented OCR-based document processing and backend services. Deployed on Render.}
+    %    \end{itemize}
+    % Forces the subsequent projects to fall entirely onto the new page
+    %\pagebreak
+    \resumeProjectHeading
+        {Nimah Art Boutique $|$ \emph{Next.js, Express, Azure} $|$ \href{https://github.com/danne-jm/group04_frontend}{[FE]} $|$ \href{https://github.com/danne-jm/group04_backend}{[BE]}}{Apr 2025 -- Jun 2025}
+        \begin{itemize}
+            \resumeItem{Extended the application with CI/CD pipelines and Azure services for storage, caching, serverless functions and email delivery.}
+        \end{itemize}
+    \resumeProjectHeading
+        {Language Learning Site $|$ \emph{TypeScript, Next.js, Express, OpenAI} $|$ \href{https://github.com/danne-jm/advancedAiFrontend}{[FE]} $|$ \href{https://github.com/danne-jm/advancedAiBackend}{[BE]}}{Feb 2025 -- Jun 2025}
+        \begin{itemize}
+            \resumeItem{Developed a full-stack language learning application. Integrated OpenAI models to provide conversational practice and automated CEFR-level text assessment. Implemented speech analysis features.}
+        \end{itemize}
+    \resumeProjectHeading
+        {Backstage Platform $|$ \emph{Laravel, PostgreSQL, Docker} $|$ \href{https://github.com/danne-jm/backstage}{GitHub}}{Feb 2025 -- May 2025}
+        \begin{itemize}
+            \resumeItem{Developed a platform for resource and operational management within associations. Implemented authentication with Google OAuth and built services. Containerized and deployed using Docker and Kubernetes.}
+        \end{itemize}
+    \resumeProjectHeading
+        {Festival Payment Application $|$ \emph{Next.js, Spring Boot}}{Sep 2024 -- Jan 2025}
+        \begin{itemize}
+            \resumeItem{Developed a front-end with a close-to mobile experience for executing payments between Rock Werchter festival goers and merchants. In collaboration with an external client.}
+        \end{itemize}
+\end{itemize}
+
+% Recommendations
+\section{References}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeProjectHeading
+        {Quentin Loos $|$ \emph{Head of Digital Platforms, Belfius}}{\href{https://www.linkedin.com/in/daniel-jaurell-mevorach/details/recommendations/}{View on LinkedIn}}
+        \begin{itemize}
+            \resumeItem{``I had the pleasure of supervising Daniel during his 5-month internship in my team, where he made a significant impact through his R\&D work. [...] His ability to synthesize these findings into a cohesive end-to-end solution was impressive, and he presented his work to stakeholders with remarkable professionalism and clarity. [...] Daniel would be a valuable asset to any team.''}
+        \end{itemize}
+\end{itemize}
+
+\end{document}
